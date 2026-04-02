@@ -1,4 +1,4 @@
-# DJ Playlist Analysis
+# Playlist Analysis
 
 ## Overview
 This project aims to bridge the gap between local DJ libraries (such as Rekordbox) and streaming platforms data. It extracts, processes, and analyzes track metadata to generate insights into playlist structures, audio features, and artist patterns.
