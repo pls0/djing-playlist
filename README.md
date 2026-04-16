@@ -5,7 +5,7 @@ This project aims to bridge the gap between local DJ libraries (such as Rekordbo
 
 ## Current Progress
 The infrastructure is currently being set up. The core functionalities implemented so far include:
-* **Spotify Web API Integration (`0_connection_API.py`):** Established secure authentication and connection with external music APIs (Spotipy/Redis for cache management).
+* **Spotify Web API Integration (`0_connection_API.py`):** Established secure authentication and connection with external music APIs (Spotipy)
 * **Local Metadata Extraction (`1_get_playlist_local.py`):** Implemented local audio file parsing using `mutagen` to extract embedded metadata (ID3 tags) from local tracks, enabling the analysis of offline DJ libraries.
 
 ## Tech Stack
@@ -15,7 +15,6 @@ The infrastructure is currently being set up. The core functionalities implement
   * `spotipy`: Spotify Web API integration.
   * `python-dotenv`: Environment variable management for API credentials.
   * `redis`: Caching and session management.
-* **Version Control:** Git & GitHub.
 
 ## Setup & Installation
 
@@ -34,12 +33,6 @@ on Windows:
 ``` powershell
 python -m venv venv
 .\venv\scripts\activate.ps1
-```
-
-on Linux/Mac:
-``` bash
-python3 -m venv venv
-source venv/bin/activate
 ```
 
 ### 2. Install Dependencies
