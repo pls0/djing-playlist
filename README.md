@@ -19,7 +19,6 @@ The infrastructure is currently being set up. The core functionalities implement
 ## Setup & Installation
 
 ### 1. Environment Setup
-##Execute these commands in your terminal. 
 
 #Clone the repository:
 ``` bash
